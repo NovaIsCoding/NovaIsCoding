@@ -1,13 +1,13 @@
 {
  "login": "NovaIsCoding",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "total": 5158,
  "commits": 5152,
  "prs": 0,
  "issues": 1,
- "streak": 5,
- "active_days": 239,
- "total_days": 371,
+ "streak": 0,
+ "active_days": 237,
+ "total_days": 365,
  "busiest": 208,
  "months": [
   {
@@ -60,43 +60,6 @@
   }
  ],
  "weeks": [
-  [
-   {
-    "date": "2025-11-30",
-    "n": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-01",
-    "n": 3,
-    "level": "FIRST_QUARTILE"
-   },
-   {
-    "date": "2025-12-02",
-    "n": 4,
-    "level": "FIRST_QUARTILE"
-   },
-   {
-    "date": "2025-12-03",
-    "n": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-04",
-    "n": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-05",
-    "n": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-06",
-    "n": 0,
-    "level": "NONE"
-   }
-  ],
   [
    {
     "date": "2025-12-07",
@@ -2017,6 +1980,13 @@
    },
    {
     "date": "2026-12-05",
+    "n": 0,
+    "level": "NONE"
+   }
+  ],
+  [
+   {
+    "date": "2026-12-06",
     "n": 0,
     "level": "NONE"
    }
